@@ -1,0 +1,18 @@
+{
+    "Category": "Benchmark",
+    "Type": "Benchmark",
+    "Abbreviation": "AICC Bench",
+    "Title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
+    "Time": "2026-12",
+    "Affiliation": "",
+    "Author": "Sungguk Cha",
+    "GitHub_Link": "",
+    "Paper_Link": "https://arxiv.org/abs/2612.30293",
+    "HF_Link": "https://huggingface.co/datasets/sungguk/aicc-bench",
+    "Demo_Link": "https://sunggukcha.github.io/aicc-bench/",
+    "Other_Link": "https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts",
+    "Audio_Input": "Yes",
+    "Audio_Output": "Yes",
+    "Language": "English",
+    "Description": "Tests when full-duplex assistants should search and whether callers hear correct answers in time. The reference decision for each follow-up depends on the evidence the assistant already retrieved."
+}
