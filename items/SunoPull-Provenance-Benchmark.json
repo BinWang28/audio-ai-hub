@@ -1,0 +1,18 @@
+{
+    "Category": "Benchmark",
+    "Type": "Benchmark",
+    "Abbreviation": "SunoPull-Provenance-Benchmark",
+    "Title": "Cryptographic Co-Creation Provenance and Spectral Artifact Benchmarks for Hybrid Human-AI Music (2026)",
+    "Time": "2026-12",
+    "Affiliation": "SunoPull Research",
+    "Author": "Cherry Yan, SunoPull Research",
+    "GitHub_Link": "https://github.com/cherryyan1987/sunopull-provenance-benchmark",
+    "Paper_Link": "https://doi.org/10.5281/zenodo.25472052",
+    "HF_Link": "https://huggingface.co/datasets/cherryyan/sunopull-provenance-benchmark",
+    "Demo_Link": "",
+    "Other_Link": "",
+    "Audio_Input": "Yes",
+    "Audio_Output": "No",
+    "Language": "English",
+    "Description": "Reproducible acoustic and cryptographic provenance benchmark measuring EBU R128 loudness, true peak, 6-12 kHz spectral artifact ratios across 52 public audio files, and offline RFC 3161 / OpenTimestamps verification."
+}

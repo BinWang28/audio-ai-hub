@@ -1,0 +1,18 @@
+{
+    "Category": "Dataset Resource",
+    "Type": "Dataset Resource",
+    "Abbreviation": "SunoPull-AI-Music-License-Audit",
+    "Title": "Commercial Licensing Compliance and Weight Provenance in Open-Source AI Music Models: A Reproducible Audit Benchmark (2026)",
+    "Time": "2026-12",
+    "Affiliation": "SunoPull Research",
+    "Author": "Cherry Yan, SunoPull Research",
+    "GitHub_Link": "https://github.com/cherryyan1987/sunopull-ai-music-license-audit",
+    "Paper_Link": "https://doi.org/10.5281/zenodo.25704186",
+    "HF_Link": "https://huggingface.co/datasets/cherryyan/sunopull-ai-music-license-audit",
+    "Demo_Link": "",
+    "Other_Link": "",
+    "Audio_Input": "No",
+    "Audio_Output": "No",
+    "Language": "English",
+    "Description": "Reproducible licensing compliance dataset and SHA-256 weight-manifest provenance audit covering 14 open-source AI music generation, stem-separation, restoration, and singing-voice conversion systems."
+}
