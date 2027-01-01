@@ -1,0 +1,18 @@
+{
+    "Category": "Benchmark",
+    "Type": "Benchmark",
+    "Abbreviation": "VibeBench",
+    "Title": "VibeBench: Open Creative Commons Benchmark for Text-to-Music Vibe Retrieval",
+    "Time": "2026-11",
+    "Affiliation": "Independent",
+    "Author": "Divieleisch Ranjan",
+    "GitHub_Link": "",
+    "Paper_Link": "",
+    "HF_Link": "https://huggingface.co/datasets/Divi19/vibebench",
+    "Demo_Link": "",
+    "Other_Link": "https://huggingface.co/Divi19/vibe-embed",
+    "Audio_Input": "Yes",
+    "Audio_Output": "No",
+    "Language": "English",
+    "Description": "Text-to-music vibe retrieval benchmark: 500 real playlist requests over 1,831 Creative Commons and public-domain song excerpts, with relevance graded 0-3 by an LLM (Phi-4)."
+}
