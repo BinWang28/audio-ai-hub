@@ -1,0 +1,18 @@
+{
+    "Category": "Model and Methods",
+    "Type": "Model",
+    "Abbreviation": "vibe-embed",
+    "Title": "vibe-embed: CPU-Friendly Multilingual Text-to-Music Retrieval via Omni-Model Distillation",
+    "Time": "2026-11",
+    "Affiliation": "Independent",
+    "Author": "Divieleisch Ranjan",
+    "GitHub_Link": "https://github.com/Divi19/Undertone",
+    "Paper_Link": "",
+    "HF_Link": "https://huggingface.co/Divi19/vibe-embed",
+    "Demo_Link": "",
+    "Other_Link": "https://huggingface.co/Divi19/vibe-embed-teacher",
+    "Audio_Input": "Yes",
+    "Audio_Output": "No",
+    "Language": "Multilingual",
+    "Description": "Apache-2.0 text-to-music retrieval model distilled from a 2x7B omni audio-text teacher (vibe-embed-teacher) into a 35 MB Int8 ONNX audio encoder and 664 MB Int8 ONNX text encoder in a shared 512-d space. Runs on CPU (~1 song/sec on 4 threads), supports 8 languages and is trained exclusively on Creative Commons and public-domain music."
+}
